@@ -147,6 +147,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 ## Plugins — Games & Entertainment
 
 - [connections.koplugin](https://github.com/odrling/connections.koplugin) — NYT Connections puzzle game.
+- [Mahjong Solitaire](https://github.com/Quad-Plex/komahjong-solitaire) — Native Mahjong Solitaire (Shanghai) with 24 3D layouts, hints, undo, shuffle, auto-solve, scoring, and per-layout statistics for e-ink screens.
 - [sudoku.koplugin](https://github.com/omer-faruq/sudoku.koplugin) — Play Sudoku on your e-reader.
 - [wordsearch.koplugin](https://github.com/omer-faruq/wordsearch.koplugin) — Solve word search puzzles on your device.
 
