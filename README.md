@@ -100,6 +100,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 - [Menu-Customizer](https://github.com/JoeBumm/Koreader-Menu-customizer) — Hide specific menus and plugin entries for a cleaner, focused interface (28+ ⭐).
 - [iconschanger.koplugin](https://github.com/ebanDev/iconschanger.koplugin) — Download and change icon packs.
 - [illustrations.koplugin](https://github.com/agaragou/illustrations.koplugin) — View and manage book illustrations in a dedicated gallery.
+- [zen-os](https://github.com/xZenLabs/zen-os) - A sleek, minimalist KOReader interface designed for distraction-free reading with customizable navigation, quick settings, and library enhancements.
 
 ## Plugins — Comics & Manga
 
