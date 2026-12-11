@@ -53,12 +53,11 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 ## Plugins — Book Discovery & Downloads
 
 - [zlibrary.koplugin (ZlibraryKO)](https://github.com/ZlibraryKO/zlibrary.koplugin) — Z-Library client for KOReader: search and download books directly on your device (947+ ⭐).
-- [zlibrary.koplugin (OctoNezd)](https://github.com/OctoNezd/zlibrary.koplugin) — Alternative Z-Library client for KOReader (152+ ⭐).
 - [libgen-opds](https://github.com/krruzic/libgen-opds) — Library Genesis and OPDS bridge: search and download books via KOReader's OPDS search. Includes GoodReads most-read lists (47+ ⭐).
 - [zotero.koplugin](https://github.com/stelzch/zotero.koplugin) — Browse and download documents from your Zotero collections on your e-reader (182+ ⭐).
 - [audiobookshelf.koplugin](https://github.com/naleo/audiobookshelf.koplugin) — Browse and download from your Audiobookshelf server (part of contrib).
 - [legado.koplugin](https://github.com/pengcw/legado.koplugin) — Read web novels from Legado's open-source reading library on KOReader (322+ ⭐).
-- [rakuyomi](https://github.com/hanatsumi/rakuyomi) — Manga reader plugin: browse and download manga from multiple sources directly in KOReader.
+- [rakuyomi](https://github.com/hanatsumi/rakuyomi) — Manga reader plugin: browse and download manga from multiple sources directly in KOReader. *Archived: no longer maintained.*
 
 ## Plugins — Reading Services Integration
 
@@ -71,7 +70,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 ## Plugins — Sync & File Management
 
 - [TelegramDownloader.koplugin](https://github.com/Evgeniy-94/TelegramDownloader.koplugin) — Send files to your e-reader via a Telegram bot.
-- [filebrowserplus.koplugin](https://github.com/patelneeraj/filebrowserplus.koplugin) — Run a Filebrowser server for wireless file management on your device.
+- [filebrowserplus.koplugin](https://github.com/patelneeraj/filebrowserplus.koplugin) — Run a Filebrowser server for wireless file management on your device. *Archived: no longer maintained.*
 - [AnnotationSync.koplugin](https://github.com/dani84bs/AnnotationSync.koplugin) — Lightweight plugin to keep annotations in sync between devices via cloud (200+ ⭐).
 - [syncthing.koplugin](https://github.com/arthurrump/syncthing.koplugin) — Run Syncthing directly from within KOReader for seamless file sync (53+ ⭐).
 - [supersync.koplugin](https://github.com/BrendanL79/supersync.koplugin) — Full metadata sync to cloud storage (Dropbox, WebDAV, etc.).
@@ -106,7 +105,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 
 ## Plugins — Comics & Manga
 
-- [rakuyomi](https://github.com/hanatsumi/rakuyomi) — Full-featured manga reader plugin: browse, search, and download manga from multiple online sources.
+- [rakuyomi](https://github.com/hanatsumi/rakuyomi) — Full-featured manga reader plugin: browse, search, and download manga from multiple online sources. *Archived: no longer maintained.*
 - [comicreader.koplugin](https://github.com/KORComic/comicreader.koplugin) — Enhance comic and paged document reading with dual-page view (135+ ⭐).
 - [comicmeta.koplugin](https://github.com/KORComic/comicmeta.koplugin) — Extract metadata from CBZ/CBR files as custom metadata (78+ ⭐).
 
@@ -137,14 +136,11 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 - [webbrowser.koplugin](https://github.com/omer-faruq/webbrowser.koplugin) — Text-based web browsing on your e-reader.
 - [gotobed.koplugin](https://github.com/edoput/gotobed.koplugin) — Enforces bedtime by locking the device.
 - [screenlockpin.koplugin](https://github.com/oleasteo/koreader-screenlockpin) — Protect your KOReader with a PIN.
-- [smartdelete.koplugin](https://github.com/tachibana-shin/smartdelete.koplugin) — Enhanced file deletion with safety warnings.
 - [weighttracker.koplugin](https://github.com/KikyTokamuro/weighttracker.koplugin) — Track weight measurements on your reader.
 - [crashlog.koplugin](https://github.com/Billiam/crashlog.koplugin) — View and filter crash logs for troubleshooting.
 - [airplanemode.koplugin](https://github.com/kodermike/airplanemode.koplugin) — Quick airplane mode toggle with plugin management.
-- [todo.koplugin](https://github.com/ZHA30/todo.koplugin) — Lightweight local to-do list plugin.
 - [updatesmanager.koplugin](https://github.com/advokatb/updatesmanager.koplugin) — Manage and control plugin and app updates.
 - [appstore.koplugin](https://github.com/omer-faruq/appstore.koplugin) — Browse and install KOReader plugins and apps.
-- [pixelart.koplugin](https://github.com/MoreFoxBeans/pixelart.koplugin) — Create pixel art on your e-ink device (32+ ⭐).
 - [weatherlockscreen.koplugin](https://github.com/loeffner/WeatherLockscreen) — Display weather information on your device's sleep screen.
 - [mtastop.koplugin](https://github.com/HaukeCornell/mtastop.koplugin) — Real-time MTA bus arrivals and local weather.
 
@@ -169,7 +165,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 ## Sync Servers (Self-Hosted)
 
 - [koreader-sync-server](https://github.com/koreader/koreader-sync-server) — Official self-hostable KOReader sync server, built on OpenResty (Lua). Docker support included.
-- [KoInsight](https://github.com/GeorgeSG/KoInsight) — Web-based reading stats dashboard that also acts as a kosync server. Docker deployable (626+ ⭐).
+- [KoInsight](https://github.com/GeorgeSG/KoInsight) — Web-based reading stats dashboard that also acts as a kosync server. Docker deployable (626+ ⭐). *Archived: no longer maintained.*
 - [kosynco](https://github.com/orosoiu/kosynco) — Lightweight self-hosted sync server with Docker support and registration controls.
 - [kosync-dotnet](https://github.com/jberlyn/kosync-dotnet) — Self-hostable sync server built with .NET and LiteDB. Admin panel included.
 - [koreader-sync (b1n4ryj4n)](https://github.com/b1n4ryj4n/koreader-sync) — Python/FastAPI-based sync server with Docker support for ARM and AMD64.
@@ -179,7 +175,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 ## Desktop & External Tools
 
 - [KoHighlights](https://github.com/noembryo/KoHighlights) — Desktop utility for viewing, editing, syncing, and exporting KOReader highlights to TXT, HTML, CSV, or Markdown.
-- [KoInsight](https://github.com/GeorgeSG/KoInsight) — Self-hosted web dashboard for visualizing KOReader reading stats with charts and insights.
+- [KoInsight](https://github.com/GeorgeSG/KoInsight) — Self-hosted web dashboard for visualizing KOReader reading stats with charts and insights. *Archived: no longer maintained.*
 - [KOReader Highlight Importer (Obsidian)](https://obsidian.md/plugins?id=koreader-highlights-importer) — Obsidian plugin to import KOReader highlights and annotations directly into your vault.
 - [PageDrop](https://github.com/spandan-kumar/PageDrop) — Android app that finds books and sends them to KOReader on jailbroken Kindles over Wi-Fi (SSH/SFTP). Optional cloud conversion is on by default and asks before the first upload.
 
