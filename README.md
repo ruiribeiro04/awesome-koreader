@@ -183,6 +183,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 
 - [KOReader Sync (calibre plugin)](https://github.com/harmtemolder/koreader-calibre-plugin) — Synchronize metadata (progress, ratings, reviews, annotations) from KOReader sidecar files to calibre.
 - [OPDS via Calibre Content Server](https://koreader.rocks/user_guide/) — Use Calibre's built-in content server with KOReader's OPDS browser to wirelessly browse and download your library.
+- [OPDS via Calibre-Web](https://github.com/janeczku/calibre-web) — Calibre-Web and its forks [Calibre-Web Automated](https://github.com/crocodilestick/Calibre-Web-Automated) and [Autocaliweb](https://codeberg.org/gelbphoenix/autocaliweb) serve their own OPDS feed from a Calibre library, which KOReader's OPDS browser can use the same way.
 
 ## Patches & Customization
 
