@@ -147,6 +147,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 - [pixelart.koplugin](https://github.com/MoreFoxBeans/pixelart.koplugin) — Create pixel art on your e-ink device (32+ ⭐).
 - [weatherlockscreen.koplugin](https://github.com/loeffner/WeatherLockscreen) — Display weather information on your device's sleep screen.
 - [mtastop.koplugin](https://github.com/HaukeCornell/mtastop.koplugin) — Real-time MTA bus arrivals and local weather.
+- [aloud.koplugin](https://github.com/nour-am/aloud) — Control the Aloud audiobook player (play/pause, ±30 s, chapters) from KOReader menus and gestures while you read on a jailbroken Kindle.
 
 ## Plugins — Games & Entertainment
 
