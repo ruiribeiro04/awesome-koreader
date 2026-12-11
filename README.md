@@ -66,6 +66,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 - [wallabag.koplugin](https://github.com/koreader/koreader) — Built-in Wallabag v2 integration for read-it-later articles.
 - [gota.koplugin](https://github.com/cristenger/gota.koplugin-for-raindrop) — Access Raindrop.io bookmarks from KOReader.
 - [karakeep.koplugin](https://github.com/AlgusDark/karakeep.koplugin) — Access Karakeep bookmarks from KOReader.
+- [tomo.koplugin](https://github.com/Tokeloshe/tomo) — A quiet social reading companion: genre rooms, notes left inside a book for its next reader, and handwritten pen pal letters.
 
 ## Plugins — Sync & File Management
 
