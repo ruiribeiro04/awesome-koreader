@@ -81,6 +81,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 ## Plugins — Highlights & Annotations
 
 - [provider-webdav-highlights.koplugin](https://github.com/fairlygood/provider-webdav-highlights.koplugin) — Export KOReader highlights to a WebDAV target (29+ ⭐).
+- [tomedown.koplugin](https://github.com/imanubdesigner/tomedown.koplugin) — Export KOReader highlights and notes into individual Markdown files per book.
 - [telegramhighlights.koplugin](https://github.com/0xmiki/telegramhighlights.koplugin) — Send highlights to a Telegram bot with images.
 - [remotenote.koplugin](https://github.com/j-v/remotenote.koplugin) — Type notes on another device for highlighted passages.
 
@@ -100,6 +101,8 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 - [Menu-Customizer](https://github.com/JoeBumm/Koreader-Menu-customizer) — Hide specific menus and plugin entries for a cleaner, focused interface (159+ ⭐).
 - [iconschanger.koplugin](https://github.com/ebanDev/iconschanger.koplugin) — Download and change icon packs.
 - [illustrations.koplugin](https://github.com/agaragou/illustrations.koplugin) — View and manage book illustrations in a dedicated gallery.
+- [zen-os](https://github.com/xZenLabs/zen-os) — Plugin that replaces KOReader's interface with a minimalist home screen, library, navigation bar and quick settings (1053+ ⭐).
+- [bookshelf.koplugin](https://github.com/AndyHazz/bookshelf.koplugin) — Customizable home screen for browsing your library by author, series, genre, or collection, with cover grids, lists, and bookshelf-style displays (1329+ ⭐).
 
 ## Plugins — Comics & Manga
 
@@ -124,6 +127,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 
 - [timeblock.koplugin](https://kindlemodshelf.me/timeblock) — Schedule KOReader reading windows with PIN-locked parental controls.
 - [notes.koplugin](https://github.com/prasy-loyola/notes.koplugin) — Handwritten notes with stylus support.
+- [ink-away.koplugin](https://github.com/EmirErtorer/ink-away.koplugin) — Drawing, notebooks and ink on any book that stays with the text when the font changes, with layers, pressure pens and palm rejection (204+ ⭐).
 - [crossword.koplugin](https://github.com/roygbyte/crossword.koplugin) — Solve crosswords on your device.
 - [calculator.koplugin](https://github.com/code2344/calculator.koplugin) — Full-featured calculator with unit conversion.
 - [digitalclock.koplugin](https://github.com/DucNg/digitalclock.koplugin) — Display time, date, and image as a clock.
@@ -149,6 +153,8 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 - [connections.koplugin](https://github.com/odrling/connections.koplugin) — NYT Connections puzzle game.
 - [sudoku.koplugin](https://github.com/omer-faruq/sudoku.koplugin) — Play Sudoku on your e-reader.
 - [wordsearch.koplugin](https://github.com/omer-faruq/wordsearch.koplugin) — Solve word search puzzles on your device.
+- [squarechess.koplugin](https://github.com/chriotte/squarechess.koplugin) — Play chess offline against Fairy-Stockfish or a friend, with 10,000 puzzles and a chess clock.
+- [Mahjong Solitaire](https://github.com/Quad-Plex/komahjong-solitaire) — Native Mahjong Solitaire (Shanghai) with 24 3D layouts, hints, undo, shuffle, auto-solve, scoring, and per-layout statistics for e-ink screens.
 
 ## Plugins — PocketBook Specific
 
@@ -175,6 +181,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 - [KoHighlights](https://github.com/noembryo/KoHighlights) — Desktop utility for viewing, editing, syncing, and exporting KOReader highlights to TXT, HTML, CSV, or Markdown.
 - [KoInsight](https://github.com/GeorgeSG/KoInsight) — Self-hosted web dashboard for visualizing KOReader reading stats with charts and insights.
 - [KOReader Highlight Importer (Obsidian)](https://obsidian.md/plugins?id=koreader-highlights-importer) — Obsidian plugin to import KOReader highlights and annotations directly into your vault.
+- [PageDrop](https://github.com/spandan-kumar/PageDrop) — Android app that finds books and sends them to KOReader on jailbroken Kindles over Wi-Fi (SSH/SFTP). Optional cloud conversion is on by default and asks before the first upload.
 
 ## Calibre Integration
 
