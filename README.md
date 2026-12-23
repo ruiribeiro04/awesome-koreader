@@ -56,6 +56,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 - [libgen-opds](https://github.com/krruzic/libgen-opds) — Library Genesis and OPDS bridge: search and download books via KOReader's OPDS search. Includes GoodReads most-read lists (47+ ⭐).
 - [zotero.koplugin](https://github.com/stelzch/zotero.koplugin) — Browse and download documents from your Zotero collections on your e-reader (182+ ⭐).
 - [audiobookshelf.koplugin](https://github.com/naleo/audiobookshelf.koplugin) — Browse and download from your Audiobookshelf server (part of contrib).
+- [KindleFetch.koplugin](https://github.com/william-spongberg/KindleFetch.koplugin) — Search Library Genesis, Z-Library, Internet Archive, Project Gutenberg and your own Calibre or OPDS libraries at once, and download books straight to your e-reader (76+ ⭐).
 - [legado.koplugin](https://github.com/pengcw/legado.koplugin) — Read web novels from Legado's open-source reading library on KOReader (322+ ⭐).
 - [rakuyomi](https://github.com/hanatsumi/rakuyomi) — Manga reader plugin: browse and download manga from multiple sources directly in KOReader. *Archived: no longer maintained.*
 
