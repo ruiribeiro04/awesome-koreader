@@ -83,6 +83,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 - [tomedown.koplugin](https://github.com/imanubdesigner/tomedown.koplugin) — Export KOReader highlights and notes into individual Markdown files per book.
 - [telegramhighlights.koplugin](https://github.com/0xmiki/telegramhighlights.koplugin) — Send highlights to a Telegram bot with images.
 - [remotenote.koplugin](https://github.com/j-v/remotenote.koplugin) — Type notes on another device for highlighted passages.
+- [wallabag-highlights.koplugin](https://github.com/agentoprimus/wallabag-highlights.koplugin) — Send highlights and notes from Wallabag articles back to your Wallabag server.
 
 ## Plugins — Dictionary & Language
 
