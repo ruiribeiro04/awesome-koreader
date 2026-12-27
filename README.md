@@ -119,6 +119,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 
 ## Plugins — Reading Tracking & Goals
 
+- [portolan.koplugin](https://github.com/wesleysmyth/portolan.koplugin) - Draws the books you have read as an old sea chart, one island for each book, on demand or as the sleep screen.
 - [readingstreak.koplugin](https://github.com/advokatb/readingstreak.koplugin) — Build reading habits and track consecutive reading days.
 - [tbrplanner.koplugin](https://github.com/omer-faruq/tbrplanner.koplugin) — Organize and schedule your To Be Read list.
 
