@@ -76,6 +76,7 @@ KOReader is a free and open-source document viewer primarily aimed at e-ink read
 - [supersync.koplugin](https://github.com/BrendanL79/supersync.koplugin) — Full metadata sync to cloud storage (Dropbox, WebDAV, etc.).
 - [emailtokoreader.koplugin](https://github.com/marinov752/emailtokoreader.koplugin) — Automatically download EPUB files from your email directly to your KOReader device.
 - [Highlight-Sync](https://github.com/gitalexcampos/koreader-Highlight-Sync) — Sync highlights, notes, and bookmarks across multiple devices using WebDAV or Dropbox (245+ ⭐).
+- [githubsync.koplugin](https://github.com/nhoelterhoff/githubsync.koplugin) — Two-way GitHub sync that pulls EPUBs from a GitHub repository onto the e-reader and pushes highlights, notes, progress and reading stats back.
 
 ## Plugins — Highlights & Annotations
 
