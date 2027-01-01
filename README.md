@@ -211,6 +211,7 @@ User patches are `.lua` files placed in `koreader/patches/` that modify KOReader
 - [iconschanger.koplugin](https://github.com/ebanDev/iconschanger.koplugin) — Plugin to download and switch between icon packs.
 - [Visual Overhaul Suite](https://github.com/SeriousHornet/KOReader.patches) — Complete visual overhaul with custom SVG icons for book status (reading, abandoned, finished).
 - [Project: Title Themes](https://github.com/joshuacant/ProjectTitle/wiki/User-Patches-for-Project-Title) — Extensive list of user patches specifically for theming Project: Title.
+- [Bookshelf Theme Creator](https://github.com/EzaelAdonai/bookshelf-theme-creator) — Windows app for making and editing [Bookshelf](https://github.com/AndyHazz/bookshelf.koplugin) plugin themes from your own pictures, with a live preview of the shelf and sending to a Kindle over Wi-Fi.
 
 ## Guides & Tutorials
 
